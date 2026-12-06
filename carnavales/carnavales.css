@@ -1,0 +1,8 @@
+.carnaval-portada{display:block;color:inherit}
+.carnaval-resumen .paq-head h3 a{color:inherit;text-decoration:none}
+.carnaval-resumen .paq-head h3 a:hover{text-decoration:underline}
+.carnaval-descripcion{color:#647d88;line-height:1.6;margin:10px 0 0}
+.carnaval-resumen .paq-precio{margin-top:auto}
+.carnavales-ficha{max-width:850px}
+.carnavales-ficha .paq-foto{aspect-ratio:16/9;max-height:360px}
+.carnavales-regreso{margin-top:28px}
