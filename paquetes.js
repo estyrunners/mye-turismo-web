@@ -701,143 +701,8 @@ window.PAQUETES = [
     ]
   },
   /* ---------- NOVIEMBRE Y DICIEMBRE 2026 — Full day ---------- */
-  {
-    "id": "fd-tierra-vasca",
-    "nombre": "Tierra Vasca · La Reja",
-    "pais": "Argentina",
-    "region": "Provincia de Buenos Aires",
-    "puerta": "full-day",
-    "tags": [
-      "full-day"
-    ],
-    "transporte": "Bus semicama",
-    "fechas": "22 nov",
-    "duracion": "1 día",
-    "precio": 89990,
-    "moneda": "ARS",
-    "reserva": 0,
-    "foto": "../collage-tierra-vasca-sin-fecha.png",
-    "fotoAlt": "Tierra Vasca: parque, salón y gastronomía",
-    "incluye": [
-      "Traslado ida y vuelta en el día",
-      "Desayuno, almuerzo y merienda",
-      "Show"
-    ],
-    "provincia": "Buenos Aires",
-    "precioLista": 109000,
-    "gastosAdministrativos": 10000,
-    "condicionPago": "Pago en efectivo",
-    "fotoContener": true
-  },
-  {
-    "id": "fd-padre-ignacio",
-    "nombre": "Rosario · Misa del Padre Ignacio",
-    "pais": "Argentina",
-    "region": "Litoral",
-    "puerta": "full-day",
-    "tags": [
-      "full-day"
-    ],
-    "transporte": "Bus semicama",
-    "fechas": "29 nov",
-    "duracion": "1 día",
-    "precio": 69990,
-    "moneda": "ARS",
-    "reserva": 0,
-    "foto": "../foto-padre-ignacio-portada.jpg",
-    "fotoAlt": "Padre Ignacio junto a la parroquia",
-    "incluye": [
-      "Traslado ida y vuelta en el día",
-      "Coordinación",
-      "Encuentro espiritual en Rosario"
-    ],
-    "provincia": "Santa Fe",
-    "precioLista": 97000,
-    "gastosAdministrativos": 10000,
-    "condicionPago": "Pago en efectivo"
-  },
-  {
-    "id": "fd-san-jose",
-    "nombre": "Termas de San José",
-    "pais": "Argentina",
-    "region": "Litoral",
-    "puerta": "full-day",
-    "tags": [
-      "full-day",
-      "termas"
-    ],
-    "transporte": "Traslado ida y vuelta",
-    "fechas": "29 nov",
-    "duracion": "1 día",
-    "precio": 95999,
-    "moneda": "ARS",
-    "reserva": 0,
-    "foto": "../collage-termas-san-jose.jpg",
-    "fotoAlt": "Termas de San José: piscinas, entrada y entorno natural",
-    "incluye": [
-      "Traslado ida y vuelta en el día",
-      "Coordinación",
-      "Entrada a las termas"
-    ],
-    "provincia": "Entre Ríos",
-    "gastosAdministrativos": 10000,
-    "pagoConsulta": "Consultá planes de pago en 1, 3 y 6 cuotas",
-    "fotoContener": true
-  },
-  {
-    "id": "fd-san-nicolas-san-pedro",
-    "nombre": "San Nicolás con San Pedro",
-    "pais": "Argentina",
-    "region": "Provincia de Buenos Aires",
-    "puerta": "full-day",
-    "tags": [
-      "full-day"
-    ],
-    "transporte": "Traslado ida y vuelta",
-    "fechas": "29 nov",
-    "duracion": "1 día",
-    "precio": 109990,
-    "moneda": "ARS",
-    "reserva": 0,
-    "foto": "../foto-san-nicolas-san-pedro-sin-textos.png",
-    "fotoAlt": "Virgen de San Nicolás, bandera argentina y paisaje del río",
-    "incluye": [
-      "Traslado ida y vuelta en el día",
-      "Almuerzo en parrilla La Querencia",
-      "Visita a la Virgen de San Nicolás",
-      "Coordinador / guía"
-    ],
-    "provincia": "Buenos Aires",
-    "gastosAdministrativos": 10000,
-    "pagoConsulta": "Consultá planes de pago en 1, 3 y 6 cuotas"
-  },
-  {
-    "id": "fd-termas-dolores",
-    "nombre": "Termas de Dolores",
-    "pais": "Argentina",
-    "region": "Provincia de Buenos Aires",
-    "puerta": "full-day",
-    "tags": [
-      "full-day"
-    ],
-    "transporte": "Bus semicama",
-    "fechas": "29 nov",
-    "duracion": "1 día",
-    "precio": 89900,
-    "moneda": "ARS",
-    "reserva": 0,
-    "gastosAdministrativos": null,
-    "foto": "../dolores.jpg",
-    "fotoAlt": "Termas de Dolores",
-    "incluye": [
-      "Bus ida y vuelta en servicio semicama",
-      "Entrada al Complejo Termal de Dolores",
-      "Almuerzo: 2 empanadas de carne y gaseosa de 600 ml",
-      "Tiempo libre en Dolores para recorrer y comprar regionales",
-      "Coordinación permanente"
-    ],
-    "provincia": "Buenos Aires"
-  },
+
+
   {
     "id": "fd-tigre-noche",
     "nombre": "Tigre de noche · gastronomía, show y baile",
@@ -2002,145 +1867,11 @@ window.PAQUETES = [
   },
 
   /* ---------- BOCA EN COLOMBIA — Final del 21 de noviembre de 2026 ---------- */
-  {
-    id: "boca-colombia-sin-aereo",
-    foto: "../boca-colombia-2026.jpeg",
-    fotoAlt: "Boca en Barranquilla: opciones de viaje para la final del 21 de noviembre",
-    fotoCompleta: true,
-    nombre: "Boca en Colombia · sin aéreo",
-    provincia: "Atlántico",
-    pais: "Colombia",
-    region: "Sudamérica",
-    subtitulo: "Final Sudamericana · hotel 3 estrellas y entrada categoría 2",
-    puerta: "aereos",
-    tags: ["aereos", "boca-colombia"],
-    transporte: "Sin aéreo",
-    fechas: "20 al 22 nov 2026 · partido 21 nov",
-    duracion: "3 días / 2 noches",
-    hotel: "Hotel 3 estrellas",
-    precio: 2017,
-    moneda: "USD",
-    incluye: [
-      "2 noches de alojamiento con desayuno, del 20 al 22 de noviembre",
-      "Traslados al estadio",
-      "Entrada a la final del 21 de noviembre, categoría 2"
-    ],
-    noIncluye: ["Pasajes aéreos"],
-    nota: "Tarifa por persona en base doble: USD 1.849 + USD 168 de impuestos = USD 2.017. Consultar disponibilidad, gastos de reserva y condiciones de pago al confirmar."
-  },
-  {
-    id: "boca-colombia-con-aereo",
-    foto: "../boca-colombia-2026.jpeg",
-    fotoAlt: "Boca en Barranquilla: opciones de viaje para la final del 21 de noviembre",
-    fotoCompleta: true,
-    nombre: "Boca en Colombia · con aéreo",
-    provincia: "Atlántico",
-    pais: "Colombia",
-    region: "Sudamérica",
-    subtitulo: "Final Sudamericana · hotel 4 estrellas, Avianca y entrada categoría 2",
-    puerta: "aereos",
-    tags: ["aereos", "boca-colombia"],
-    transporte: "Aéreo con Avianca",
-    fechas: "19 al 22 nov 2026 · partido 21 nov",
-    duracion: "4 días / 3 noches",
-    hotel: "Hotel 4 estrellas",
-    precio: 5758,
-    moneda: "USD",
-    incluye: [
-      "Ticket aéreo de Avianca",
-      "Traslados de llegada y salida (In/Out)",
-      "3 noches de alojamiento con desayuno, del 19 al 22 de noviembre",
-      "Traslados al estadio",
-      "Entrada a la final del 21 de noviembre, categoría 2"
-    ],
-    nota: "Tarifa por persona en base doble: USD 5.279 + USD 479 de impuestos = USD 5.758. Consultar disponibilidad, gastos de reserva, aeropuerto de salida, equipaje y condiciones de pago al confirmar."
-  },
+
+
   /* ---------- FULL DAY ---------- */
-  {
-    "id": "fd-guaychu",
-    "foto": "../foto-termas-guaychu.jpg",
-    "fotoAlt": "Pileta climatizada del complejo termal de Gualeguaychú",
-    "nombre": "Termas del Guaychú",
-    "provincia": "Entre Ríos",
-    "pais": "Argentina",
-    "region": "Litoral",
-    "puerta": "full-day",
-    "tags": [
-      "full-day",
-      "termas"
-    ],
-    "transporte": "Bus semicama",
-    "fechas": "29 nov",
-    "duracion": "1 día",
-    "precio": 79990,
-    "precioLista": 97000,
-    "moneda": "ARS",
-    "reserva": 0,
-    "incluye": [
-      "Traslado ida y vuelta en el día",
-      "Coordinación"
-    ],
-    "gastosAdministrativos": 10000,
-    "condicionPago": "Pago en efectivo"
-  },
-  {
-    "id": "fd-rosario-san-nicolas",
-    "foto": "../foto-rosario.jpg",
-    "fotoAlt": "El Monumento a la Bandera, en Rosario",
-    "fotoCredito": "Ermell · CC BY-SA 4.0",
-    "nombre": "Rosario y Virgen de San Nicolás",
-    "provincia": "Santa Fe Buenos Aires",
-    "pais": "Argentina",
-    "region": "Litoral",
-    "puerta": "full-day",
-    "tags": [
-      "full-day"
-    ],
-    "transporte": "Bus · servicio según fecha",
-    "fechas": "21 nov · 28 nov",
-    "duracion": "1 día",
-    "precio": 105990,
-    "precioLista": 124990,
-    "moneda": "ARS",
-    "reserva": 0,
-    "incluye": [
-      "Traslado ida y vuelta en el día",
-      "Almuerzo completo con bebida",
-      "Visita al Santuario de la Virgen de San Nicolás",
-      "Visita al Monumento a la Bandera",
-      "Tiempo libre en la costanera",
-      "Coordinador permanente"
-    ],
-    "salidas": [
-      {
-        "fechas": "21 nov",
-        "precio": 105990,
-        "transporte": "Bus Mix",
-        "incluye": [
-          "Traslado ida y vuelta en el día",
-          "Almuerzo completo con bebida",
-          "Visita al Santuario de la Virgen de San Nicolás",
-          "Visita al Monumento a la Bandera",
-          "Tiempo libre en la costanera",
-          "Coordinador permanente"
-        ],
-        "precioLista": 124990
-      },
-      {
-        "fechas": "28 nov",
-        "precio": 89990,
-        "precioLista": 109000,
-        "gastosAdministrativos": 10000,
-        "condicionPago": "Pago en efectivo",
-        "transporte": "Bus semicama",
-        "incluye": [
-          "Traslado ida y vuelta en el día",
-          "Coordinación",
-          "Visita a regionales"
-        ]
-      }
-    ]
-  },
+
+
   {
     id: "fd-chascomus",
     foto: "../foto-chascomus.jpg",
@@ -2180,11 +1911,10 @@ window.PAQUETES = [
       "full-day",
       "termas"
     ],
-    "transporte": "Bus · servicio según fecha",
-    "fechas": "29 nov · 6 y 20 dic",
+    "transporte": "Bus Mix",
+    "fechas": "20 dic",
     "duracion": "1 día",
-    "precio": 105990,
-    "precioLista": 124990,
+    "precio": 114990,
     "moneda": "ARS",
     "reserva": 0,
     "incluye": [
@@ -2195,19 +1925,7 @@ window.PAQUETES = [
     ],
     "salidas": [
       {
-        "fechas": "29 nov",
-        "precio": 105990,
-        "transporte": "Bus Mix",
-        "incluye": [
-          "Traslado ida y vuelta en el día",
-          "Entrada al complejo termal",
-          "Visita a regionales",
-          "Coordinador permanente"
-        ],
-        "precioLista": 124990
-      },
-      {
-        "fechas": "6 y 20 dic",
+        "fechas": "20 dic",
         "precio": 114990,
         "condicionPago": "Efectivo o transferencia",
         "cuotas": {
@@ -2222,7 +1940,12 @@ window.PAQUETES = [
           "Coordinador permanente"
         ]
       }
-    ]
+    ],
+    "cuotas": {
+      "cantidad": 6,
+      "valor": 26834
+    },
+    "condicionPago": "Efectivo o transferencia"
   },
   {
     "id": "fd-san-pedro",
@@ -2236,36 +1959,22 @@ window.PAQUETES = [
     "tags": [
       "full-day"
     ],
-    "transporte": "Bus · servicio según fecha",
-    "fechas": "22 nov · 5 y 19 dic",
+    "transporte": "Bus Mix",
+    "fechas": "19 dic",
     "duracion": "1 día",
-    "precio": 105990,
-    "precioLista": 124990,
+    "precio": 109990,
     "moneda": "ARS",
     "reserva": 0,
     "incluye": [
       "Traslado ida y vuelta en el día",
-      "Visita guiada por la campiña",
-      "Almuerzo con parrilla libre",
+      "Visita guiada a La Campiña",
+      "Almuerzo con parrilla libre, guarnición, postre y bebida sin alcohol",
       "Tiempo libre en Vuelta de Obligado",
       "Coordinador permanente"
     ],
     "salidas": [
       {
-        "fechas": "22 nov",
-        "precio": 105990,
-        "transporte": "Bus Mix",
-        "incluye": [
-          "Traslado ida y vuelta en el día",
-          "Visita guiada por la campiña",
-          "Almuerzo con parrilla libre",
-          "Tiempo libre en Vuelta de Obligado",
-          "Coordinador permanente"
-        ],
-        "precioLista": 124990
-      },
-      {
-        "fechas": "5 y 19 dic",
+        "fechas": "19 dic",
         "precio": 109990,
         "condicionPago": "Efectivo o transferencia",
         "cuotas": {
@@ -2281,7 +1990,12 @@ window.PAQUETES = [
           "Coordinador permanente"
         ]
       }
-    ]
+    ],
+    "cuotas": {
+      "cantidad": 6,
+      "valor": 25664
+    },
+    "condicionPago": "Efectivo o transferencia"
   },
   {
     "id": "fd-colon",
@@ -2296,11 +2010,10 @@ window.PAQUETES = [
       "full-day",
       "termas"
     ],
-    "transporte": "Bus · servicio según fecha",
-    "fechas": "28 nov · 5 y 19 dic",
+    "transporte": "Bus Mix",
+    "fechas": "19 dic",
     "duracion": "1 día",
-    "precio": 99990,
-    "precioLista": 114990,
+    "precio": 104990,
     "moneda": "ARS",
     "reserva": 0,
     "incluye": [
@@ -2311,19 +2024,7 @@ window.PAQUETES = [
     ],
     "salidas": [
       {
-        "fechas": "28 nov",
-        "precio": 99990,
-        "transporte": "Bus Mix",
-        "incluye": [
-          "Traslado ida y vuelta en el día",
-          "Entrada al complejo termal",
-          "Visita a regionales",
-          "Coordinador permanente"
-        ],
-        "precioLista": 114990
-      },
-      {
-        "fechas": "5 y 19 dic",
+        "fechas": "19 dic",
         "precio": 104990,
         "condicionPago": "Efectivo o transferencia",
         "cuotas": {
@@ -2338,7 +2039,12 @@ window.PAQUETES = [
           "Coordinador permanente"
         ]
       }
-    ]
+    ],
+    "cuotas": {
+      "cantidad": 6,
+      "valor": 24500
+    },
+    "condicionPago": "Efectivo o transferencia"
   },
 
   /* ---------- FULL DAY (collage vertical) ----------
@@ -2391,7 +2097,7 @@ window.PAQUETES = [
     puerta: "escapadas",
     tags: ["escapadas"],
     transporte: "Bus semicama",
-    fechas: "Consultar fecha · noviembre y diciembre",
+    fechas: "Consultar fecha · diciembre",
     duracion: "6 días / 4 noches",
     hotel: "Clima 3 / Gran Parque",
     precio: 333940,
@@ -2421,7 +2127,7 @@ window.PAQUETES = [
     puerta: "escapadas",
     tags: ["escapadas"],
     transporte: "Bus semicama",
-    fechas: "Consultar fecha · noviembre y diciembre",
+    fechas: "Consultar fecha · diciembre",
     duracion: "6 días / 4 noches",
     hotel: "Luz y Fuerza — habitación standard",
     precio: 436940,
@@ -2497,38 +2203,7 @@ window.PAQUETES = [
       "Visita a Villa Caviahue"
     ]
   },
-  {
-    id: "bus-ruinas-termas-volcanes-oa",
-    foto: "../collage-ruinas-termas-volcanes.jpg",
-    fotoAlt: "Formaciones de piedra, termas de Fiambalá y cerros del noroeste",
-    fotoCompleta: true,
-    nombre: "Ruinas, Termas y Volcanes",
-    provincia: "Catamarca",
-    pais: "Argentina",
-    region: "Norte NOA",
-    puerta: "escapadas",
-    tags: ["escapadas", "termas"],
-    transporte: "Bus cama",
-    fechas: "Consultar fecha · noviembre",
-    duracion: "8 días / 5 noches",
-    hotel: "A confirmar — 2 noches en Aimogasta, 2 en Belén y 1 en Tafí del Valle",
-    precio: 965880,
-    moneda: "ARS",
-    reserva: 15000,
-    circuitos: [
-      { nombre: "Circuito 1 · Media pensión", precio: 965880 },
-      { nombre: "Circuito 2 · Media pensión con Piedra Pómez", precio: 1214340 }
-    ],
-    incluye: [
-      "Bus cama ida y vuelta",
-      "5 noches de alojamiento con media pensión",
-      "Ruta del Adobe, Termas de Fiambalá, Belén, Londres y El Shincal",
-      "Santa María, Amaicha del Valle, Abra del Infiernillo y Quebrada de los Sosa",
-      "Coordinador permanente",
-      "Circuito 2: excursión a Piedra Pómez en camioneta",
-      "No incluye entradas a los sitios"
-    ]
-  },
+
 
   /* ---------- ESCAPADAS EN BUS — temporada baja ---------- */
   /* ---------- ESCAPADAS EN BUS — Oct a Dic ---------- */
@@ -2544,7 +2219,7 @@ window.PAQUETES = [
     puerta: "escapadas",
     tags: ["escapadas", "termas"],
     transporte: "Bus semicama",
-    fechas: "Noviembre y diciembre",
+    fechas: "diciembre",
     duracion: "5 días / 4 noches",
     hotel: "Clima Termal Suite / Ex Apart La Fuente",
     precio: 268340,
@@ -2569,7 +2244,7 @@ window.PAQUETES = [
     puerta: "escapadas",
     tags: ["escapadas", "termas"],
     transporte: "Bus semicama",
-    fechas: "Noviembre y diciembre",
+    fechas: "diciembre",
     duracion: "5 días / 4 noches",
     hotel: "Paraíso Termal / Guarumba",
     precio: 327180,
@@ -2643,7 +2318,7 @@ window.PAQUETES = [
     puerta: "escapadas",
     tags: ["escapadas", "sierras"],
     transporte: "Bus semicama",
-    fechas: "Noviembre y diciembre",
+    fechas: "diciembre",
     duracion: "6 días / 4 noches",
     hotel: "San Jorge — habitación standard",
     precio: 348640,
@@ -2655,136 +2330,8 @@ window.PAQUETES = [
     ],
     incluye: ["Bus semicama ida y vuelta", "4 noches de alojamiento", "Piscina climatizada", "Coordinador"]
   },
-  {
-    id: "bus-catamarca-magica",
-    foto: "../foto-catamarca-termas.jpg",
-    fotoAlt: "Pileta de aguas termales entre la piedra y la vegetación, en Catamarca",
-    nombre: "Catamarca Mágica",
-    provincia: "Catamarca",
-    pais: "Argentina",
-    region: "Norte NOA",
-    puerta: "escapadas",
-    tags: ["escapadas", "norte"],
-    transporte: "Bus cama",
-    fechas: "Noviembre",
-    duracion: "7 días / 4 noches",
-    hotel: "De Turismo, Tinogasta",
-    precio: 815440,
-    moneda: "ARS",
-    reserva: 15000,
-    circuitos: [
-      { nombre: "Media pensión", precio: 815440 },
-      { nombre: "Media pensión + Ruta de los SeisMil", precio: 885440 }
-    ],
-    incluye: ["Bus cama ida y vuelta", "4 noches de alojamiento", "Ruta del Adobe", "Termas de Fiambalá (sin entradas)", "Salida grupal con coordinador"]
-  },
-  {
-    id: "bus-iguazu",
-    foto: "../foto-iguazu.jpg",
-    fotoAlt: "Cataratas del Iguazú",
-    nombre: "Cataratas del Iguazú",
-    provincia: "Misiones",
-    pais: "Argentina",
-    region: "Litoral",
-    puerta: "escapadas",
-    tags: ["escapadas", "litoral"],
-    transporte: "Bus semicama",
-    fechas: "Noviembre",
-    duracion: "7 días / 4 noches",
-    hotel: "Tropical, Puerto Iguazú",
-    precio: 571180,
-    moneda: "ARS",
-    reserva: 15000,
-    circuitos: [{ nombre: "Media pensión", precio: 571180 }],
-    incluye: [
-      "Bus semicama ida y vuelta",
-      "4 noches de alojamiento",
-      "Ruinas de San Ignacio y Minas de Wanda",
-      "Cataratas lado argentino y lado brasilero (sin entradas)",
-      "Salida grupal con coordinador"
-    ]
-  },
-  {
-    id: "bus-laguna-brava-oct",
-    foto: "../foto-laguna-brava.jpg",
-    fotoAlt: "Volcán y flamencos en la laguna de altura de Laguna Brava",
-    nombre: "Laguna Brava y Valles Milenarios",
-    provincia: "La Rioja",
-    pais: "Argentina",
-    region: "Cuyo Norte NOA",
-    subtitulo: "Salidas de noviembre",
-    puerta: "escapadas",
-    tags: ["escapadas", "norte"],
-    transporte: "Bus cama",
-    fechas: "Noviembre",
-    duracion: "7 días / 4 noches",
-    hotel: "Cuesta de Miranda 2, Villa Unión",
-    precio: 737980,
-    moneda: "ARS",
-    reserva: 15000,
-    destacado: "Nuevo destino",
-    circuitos: [
-      { nombre: "Desayuno", precio: 737980 },
-      { nombre: "Media pensión", precio: 894640 },
-      { nombre: "Media pensión + Talampaya y Valle de la Luna", precio: 971180 }
-    ],
-    incluye: ["Bus cama ida y vuelta", "4 noches de alojamiento", "Laguna Brava en excursión 4x4", "Salida grupal con coordinador"]
-  },
-  {
-    id: "bus-mendoza-cacheuta",
-    foto: "../foto-mendoza-vinedos.jpg",
-    fotoAlt: "Hileras de viñedos mendocinos con la cordillera nevada de fondo",
-    nombre: "Mendoza y Termas de Cacheuta",
-    provincia: "Mendoza",
-    pais: "Argentina",
-    region: "Cuyo",
-    subtitulo: "En bus semicama",
-    puerta: "escapadas",
-    tags: ["escapadas", "termas", "cuyo"],
-    transporte: "Bus semicama",
-    fechas: "Noviembre",
-    duracion: "6 días / 4 noches",
-    hotel: "Cordón del Plata",
-    precio: 481740,
-    moneda: "ARS",
-    reserva: 15000,
-    circuitos: [
-      { nombre: "Desayuno", precio: 481740 },
-      { nombre: "Media pensión + tour Mendoza y bodega", precio: 605480 },
-      { nombre: "Media pensión + Alta Montaña", precio: 711440 }
-    ],
-    incluye: ["Bus semicama ida y vuelta", "4 noches de alojamiento", "Termas de Cacheuta (sin entrada)", "Salida grupal con coordinador"]
-  },
-  {
-    id: "bus-puerto-madryn",
-    foto: "../foto-puerto-madryn.jpg",
-    fotoAlt: "Ballenas francas australes frente a la costa de Puerto Madryn",
-    nombre: "Puerto Madryn",
-    provincia: "Chubut",
-    pais: "Argentina",
-    region: "Patagonia",
-    puerta: "escapadas",
-    tags: ["escapadas", "patagonia"],
-    transporte: "Bus semicama",
-    fechas: "Noviembre",
-    duracion: "7 días / 4 noches",
-    hotel: "Rayentray — habitación con vista al mar",
-    precio: 632880,
-    moneda: "ARS",
-    reserva: 15000,
-    circuitos: [
-      { nombre: "Desayuno", precio: 632880 },
-      { nombre: "Media pensión", precio: 679980 },
-      { nombre: "Media pensión + avistaje de ballenas", precio: 998180 }
-    ],
-    incluye: [
-      "Bus semicama ida y vuelta",
-      "4 noches de alojamiento",
-      "Spa y piscina",
-      "Valle Inferior: Trelew, Rawson, Playa Unión y Gaimán",
-      "Salida grupal con coordinador"
-    ]
-  },
+
+
   {
     id: "bus-carlos-paz",
     foto: "../landing-carlos-paz.jpg",
@@ -2797,7 +2344,7 @@ window.PAQUETES = [
     puerta: "escapadas",
     tags: ["escapadas", "sierras"],
     transporte: "Bus semicama",
-    fechas: "Noviembre y diciembre",
+    fechas: "diciembre",
     duracion: "6 días / 4 noches",
     hotel: "El Mirador",
     precio: 314740,
@@ -2805,8 +2352,8 @@ window.PAQUETES = [
     reserva: 15000,
     circuitos: [
       { nombre: "Desayuno", precio: 314740 },
-      { nombre: "Media pensión", precio: 357940, nota: "$371.480 en noviembre y diciembre" },
-      { nombre: "Pensión completa", precio: 415640, nota: "$442.680 en noviembre y diciembre" }
+      { nombre: "Media pensión", precio: 357940, nota: "$371.480 en diciembre" },
+      { nombre: "Pensión completa", precio: 415640, nota: "$442.680 en diciembre" }
     ],
     incluye: ["Bus semicama ida y vuelta", "4 noches de alojamiento", "Hidromasaje climatizado, gimnasio y sala de juegos", "Coordinador"]
   },
@@ -2847,68 +2394,8 @@ window.PAQUETES = [
       "No incluye entradas a las ruinas del city tour de Cusco"
     ]
   },
-  {
-    id: "aereo-salta",
-    foto: "../foto-cafayate.jpg",
-    fotoAlt: "Quebrada de las Conchas, Cafayate",
-    fotoCredito: "Bernard Gagnon · CC BY-SA 4.0",
-    nombre: "Salta",
-    provincia: "Salta",
-    pais: "Argentina",
-    region: "Norte NOA",
-    puerta: "aereos",
-    tags: ["aereos", "norte"],
-    transporte: "Aéreo JetSmart",
-    fechas: "25 nov · 1 dic",
-    duracion: "5 días / 4 noches",
-    hotel: "Mirador del Cerro",
-    precio: 562640,
-    moneda: "ARS",
-    reserva: 15000,
-    circuitos: [
-      { nombre: "Desayuno buffet", precio: 562640 },
-      { nombre: "Media pensión", precio: 684880 },
-      { nombre: "Media pensión + Cafayate y bodega", precio: 802940 }
-    ],
-    incluye: [
-      "Aéreo ida y vuelta con equipaje incluido",
-      "Transfer in/out",
-      "4 noches de alojamiento",
-      "City tour, Quebrada San Lorenzo, Cerro San Bernardo y mercado artesanal",
-      "Cobertura de salud"
-    ]
-  },
-  {
-    id: "aereo-mendoza-cacheuta",
-    foto: "../foto-cacheuta.jpg",
-    fotoAlt: "Piletas termales de Cacheuta entre las rocas del cañón",
-    nombre: "Mendoza y Termas de Cacheuta",
-    provincia: "Mendoza",
-    pais: "Argentina",
-    region: "Cuyo",
-    subtitulo: "En avión, salida de diciembre",
-    puerta: "aereos",
-    tags: ["aereos", "termas", "cuyo"],
-    transporte: "Aéreo JetSmart",
-    fechas: "Salida 1 de diciembre",
-    duracion: "5 días / 4 noches",
-    hotel: "M. Céntrico",
-    precio: 642440,
-    moneda: "ARS",
-    reserva: 15000,
-    circuitos: [
-      { nombre: "Desayuno buffet", precio: 642440 },
-      { nombre: "Media pensión + tour Mendoza y bodega", precio: 824780 },
-      { nombre: "Media pensión + Alta Montaña", precio: 924780 }
-    ],
-    incluye: [
-      "Aéreo ida y vuelta con equipaje incluido",
-      "Transfer in/out",
-      "4 noches de alojamiento",
-      "Termas de Cacheuta (sin entrada)",
-      "Cobertura de salud"
-    ]
-  },
+
+
   {
     id: "aereo-esquel-tulipanes",
     foto: "../foto-esquel-tulipanes.jpg",
@@ -2950,7 +2437,7 @@ window.PAQUETES = [
     puerta: "aereos",
     tags: ["aereos", "patagonia"],
     transporte: "Aéreo Aerolíneas Argentinas",
-    fechas: "Noviembre y diciembre",
+    fechas: "diciembre",
     duracion: "7 días / 6 noches",
     hotel: "Ushuaia (Ushuaia) + Tehuel (El Calafate)",
     precio: 1543840,
@@ -2969,151 +2456,7 @@ window.PAQUETES = [
       "Cobertura de salud"
     ]
   },
-  {
-    id: "brasil-buzios-arraial-coronado",
-    foto: "../foto-arraial.jpg",
-    fotoAlt: "Bahía de Arraial do Cabo desde lo alto",
-    nombre: "Búzios y Arraial do Cabo",
-    provincia: "Río de Janeiro",
-    pais: "Brasil",
-    region: "Nordeste",
-    subtitulo: "Hotel Coronado Beach",
-    puerta: "aereos",
-    tags: ["aereos", "brasil", "playa"],
-    transporte: "Aéreo",
-    fechas: "6 dic",
-    duracion: "7 días / 6 noches",
-    hotel: "Coronado Beach — frente a la playa de João Fernandes",
-    precio: 1140,
-    moneda: "USD",
-    reserva: 50,
-    circuitos: [
-      { nombre: "Desayuno y merienda", precio: 1140 },
-      { nombre: "Media pensión y merienda", precio: 1250 },
-      { nombre: "Media pensión + excursión Arraial do Cabo", precio: 1310 }
-    ],
-    incluye: ["Aéreo ida y vuelta con equipaje incluido", "Traslados in/out", "6 noches de alojamiento", "Cobertura de salud"]
-  },
-  {
-    id: "brasil-buzios-arraial-brisas",
-    foto: "../foto-arraial.jpg",
-    fotoAlt: "Bahía de Arraial do Cabo desde lo alto",
-    nombre: "Búzios y Arraial do Cabo",
-    provincia: "Río de Janeiro",
-    pais: "Brasil",
-    region: "Nordeste",
-    subtitulo: "Pousada Brisas de Buzios",
-    puerta: "aereos",
-    tags: ["aereos", "brasil", "playa"],
-    transporte: "Aéreo",
-    fechas: "6 dic",
-    duracion: "7 días / 6 noches",
-    hotel: "Pousada Brisas de Buzios",
-    precio: 930,
-    moneda: "USD",
-    reserva: 50,
-    circuitos: [
-      { nombre: "Desayuno", precio: 930 },
-      { nombre: "Desayuno + excursión Arraial do Cabo", precio: 1040 }
-    ],
-    incluye: ["Aéreo ida y vuelta con equipaje incluido", "Traslados in/out", "6 noches de alojamiento", "Cobertura de salud"]
-  },
-  {
-    id: "brasil-cabo-frio-rio",
-    foto: "../foto-rio.jpg",
-    fotoAlt: "Atardecer sobre Río de Janeiro y Copacabana",
-    nombre: "Cabo Frío y Río de Janeiro",
-    provincia: "Río de Janeiro",
-    pais: "Brasil",
-    region: "Nordeste",
-    puerta: "aereos",
-    tags: ["aereos", "brasil", "playa"],
-    transporte: "Aéreo",
-    fechas: "Salida 28 de noviembre",
-    duracion: "8 días / 7 noches",
-    hotel: "Copa Sul (Río, 3 noches) + Marlen (Cabo Frío, 4 noches)",
-    precio: 1100,
-    moneda: "USD",
-    reserva: 50,
-    circuitos: [
-      { nombre: "Desayuno", precio: 1100 },
-      { nombre: "Media pensión", precio: 1300 },
-      { nombre: "Media pensión + full day Río: Cristo y Pan de Azúcar", precio: 1420 }
-    ],
-    incluye: ["Aéreo ida y vuelta con equipaje incluido", "Traslados in/out", "7 noches de alojamiento", "Cobertura de salud"]
-  },
-  {
-    id: "brasil-maceio",
-    foto: "../foto-maceio.jpg",
-    fotoAlt: "La costanera de Ponta Verde, Maceió",
-    nombre: "Maceió",
-    provincia: "Alagoas",
-    pais: "Brasil",
-    region: "Nordeste",
-    puerta: "aereos",
-    tags: ["aereos", "brasil", "playa"],
-    transporte: "Aéreo",
-    fechas: "28 nov · 5 dic",
-    duracion: "9 días / 7 noches",
-    hotel: "Ponta Verde",
-    precio: 1250,
-    moneda: "USD",
-    reserva: 50,
-    circuitos: [
-      { nombre: "Desayuno", precio: 1250, tercerPax: 1160, nota: "$1.360 en la salida del 5 de diciembre" },
-      { nombre: "Media pensión", precio: 1410, tercerPax: 1320, nota: "$1.520 en la salida del 5 de diciembre" },
-      { nombre: "Media pensión + excursión a Maragogi", precio: 1460, tercerPax: 1370, nota: "$1.570 en la salida del 5 de diciembre" }
-    ],
-    incluye: ["Aéreo ida y vuelta con equipaje incluido", "Traslados in/out", "7 noches de alojamiento", "Cobertura de salud"]
-  },
-  {
-    id: "brasil-natal-2026",
-    foto: "../foto-natal.jpg",
-    fotoAlt: "Morro do Careca y la playa de Natal",
-    nombre: "Natal",
-    provincia: "Río Grande do Norte",
-    pais: "Brasil",
-    region: "Nordeste",
-    subtitulo: "Hotel Visual Praia — salidas de noviembre y diciembre",
-    puerta: "aereos",
-    tags: ["aereos", "brasil", "playa"],
-    transporte: "Aéreo",
-    fechas: "6 dic",
-    duracion: "7 días / 6 noches",
-    hotel: "Visual Praia, Ponta Negra",
-    precio: 1190,
-    moneda: "USD",
-    reserva: 50,
-    circuitos: [
-      { nombre: "Desayuno", precio: 1190, nota: "$1.280 en la salida del 6 de diciembre" },
-      { nombre: "Media pensión", precio: 1290, nota: "$1.380 en la salida del 6 de diciembre" },
-      { nombre: "Media pensión + excursión a Pipa", precio: 1320, nota: "$1.410 en la salida del 6 de diciembre" }
-    ],
-    incluye: ["Aéreo ida y vuelta con equipaje incluido", "Traslados in/out", "6 noches de alojamiento", "Cobertura de salud"]
-  },
-  {
-    id: "brasil-praia-do-frances",
-    foto: "../foto-praia-do-frances.jpg",
-    fotoAlt: "Jangada en la playa de Praia do Francês, Alagoas",
-    nombre: "Praia do Francês",
-    provincia: "Alagoas",
-    pais: "Brasil",
-    region: "Nordeste",
-    puerta: "aereos",
-    tags: ["aereos", "brasil", "playa"],
-    transporte: "Aéreo",
-    fechas: "28 nov · 5 dic",
-    duracion: "9 días / 7 noches",
-    hotel: "Ponta Verde Frances — servicio de playa, frente al mar",
-    precio: 1400,
-    moneda: "USD",
-    reserva: 50,
-    circuitos: [
-      { nombre: "Desayuno", precio: 1400, tercerPax: 1210, nota: "$1.510 en la salida del 5 de diciembre" },
-      { nombre: "Media pensión", precio: 1680, tercerPax: 1490, nota: "$1.790 en la salida del 5 de diciembre" }
-    ],
-    incluye: ["Aéreo ida y vuelta con equipaje incluido", "Traslados in/out", "7 noches de alojamiento", "Cobertura de salud"]
-  },
+
 
   /* ---------- VERANO 2027 — Brasil ---------- */
   {
@@ -3608,7 +2951,7 @@ window.PUERTAS = [
     fotoAlt: "Valle y sierras en La Falda",
     eyebrow: "De 4 a 6 noches",
     titulo: "Escapadas en bus",
-    bajada: "Salidas grupales con coordinador, en noviembre y diciembre.",
+    bajada: "Salidas grupales con coordinador, en diciembre.",
     tag: "escapadas"
   },
   {

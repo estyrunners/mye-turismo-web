@@ -328,6 +328,12 @@ if (boca.length) {
   mkdirSync("boca-colombia", { recursive: true });
   writeFileSync("boca-colombia/index.html", html, "utf8");
   console.log(`✓ boca-colombia/index.html — ${boca.length} opciones`);
+} else {
+  mkdirSync("boca-colombia", { recursive: true });
+  writeFileSync("boca-colombia/index.html", `<!doctype html>
+<html lang="es-AR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Salida finalizada | MyE Turismo</title><link rel="stylesheet" href="../catalogo.css"></head>
+<body><main class="hero"><div class="container"><span class="eyebrow">MyE Turismo</span><h1>Esta salida ya finalizó</h1><p>Encontrá nuestras próximas salidas y propuestas de viaje.</p><p><a class="btn btn-primary" href="../">Ver las próximas salidas</a></p></div></main></body></html>`, "utf8");
+  console.log("✓ boca-colombia/index.html — salida finalizada");
 }
 
 console.log("\nListo. Landings generadas desde paquetes.js.");
