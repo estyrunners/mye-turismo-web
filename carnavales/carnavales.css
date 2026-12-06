@@ -6,3 +6,6 @@
 .carnavales-ficha{max-width:850px}
 .carnavales-ficha .paq-foto img{height:clamp(180px,40vw,360px);aspect-ratio:auto;object-fit:cover}
 .carnavales-regreso{margin-top:28px}
+.carnavales-portada-interior{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:32px}
+.carnavales-portada img{display:block;width:100%;height:auto;border-radius:18px}
+@media(max-width:700px){.carnavales-portada-interior{grid-template-columns:1fr;gap:24px}}
