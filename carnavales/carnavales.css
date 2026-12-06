@@ -4,5 +4,5 @@
 .carnaval-descripcion{color:#647d88;line-height:1.6;margin:10px 0 0}
 .carnaval-resumen .paq-precio{margin-top:auto}
 .carnavales-ficha{max-width:850px}
-.carnavales-ficha .paq-foto{aspect-ratio:16/9;max-height:360px}
+.carnavales-ficha .paq-foto img{height:clamp(180px,40vw,360px);aspect-ratio:auto;object-fit:cover}
 .carnavales-regreso{margin-top:28px}
