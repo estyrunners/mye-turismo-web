@@ -293,9 +293,9 @@ window.PAQUETES = [
       "carnavales",
       "escapadas"
     ],
-    "foto": "../foto-carnavales-san-rafael.jpg",
-    "fotoAlt": "Paisaje del Cañón del Atuel en San Rafael, Mendoza",
-    "fotoCredito": "Pablo D. Flores · CC BY-SA 2.5",
+    "foto": "../foto-carnavales-san-rafael-valle-grande.jpg",
+    "fotoAlt": "Agua turquesa del embalse Valle Grande entre montañas, San Rafael, Mendoza",
+    "fotoCredito": "Miguel · CC BY-SA 2.0",
     "transporte": "Bus semicama",
     "fechas": "5 feb de 2027",
     "duracion": "5 días / 3 noches",

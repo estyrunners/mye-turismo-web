@@ -6,6 +6,7 @@
 .carnavales-ficha{max-width:850px}
 .carnavales-ficha .paq-foto img{height:clamp(180px,40vw,360px);aspect-ratio:auto;object-fit:cover}
 .carnavales-regreso{margin-top:28px}
+#carnaval-san-rafael .paq-foto::after{content:"🎭";position:absolute;right:14px;bottom:14px;display:grid;place-items:center;width:64px;height:64px;border-radius:50%;background:rgba(255,247,222,.95);box-shadow:0 4px 16px rgba(18,52,71,.2);font-size:42px;line-height:1;pointer-events:none}
 .carnavales-portada-interior{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:32px}
 .carnavales-portada img{display:block;width:100%;height:auto;border-radius:18px}
 @media(max-width:700px){.carnavales-portada-interior{grid-template-columns:1fr;gap:24px}}
