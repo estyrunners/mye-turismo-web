@@ -95,8 +95,8 @@ window.PAQUETES = [
       "carnavales",
       "escapadas"
     ],
-    "foto": "../foto-carnavales-salta.jpg",
-    "fotoAlt": "Catedral de Salta iluminada de noche",
+    "foto": "../foto-carnavales-salta-nortenos.jpeg",
+    "fotoAlt": "Carnavales norteños y arquitectura histórica de Salta",
     "transporte": "Bus semicama",
     "fechas": "5 feb de 2027",
     "duracion": "6 días / 3 noches",
