@@ -195,9 +195,8 @@ window.PAQUETES = [
       "carnavales",
       "escapadas"
     ],
-    "foto": "../foto-carnavales-bariloche.jpg",
-    "fotoAlt": "Vista aérea de Bariloche, su catedral y la costa del lago Nahuel Huapi",
-    "fotoCredito": "Gajes del Youtuber · CC BY 3.0",
+    "foto": "../portada-carnaval-bariloche.png",
+    "fotoAlt": "Paisaje de lago y bosque con la palabra Carnaval",
     "transporte": "Bus semicama",
     "fechas": "5 feb de 2027",
     "duracion": "6 días / 3 noches",
