@@ -15,6 +15,302 @@
    ============================================================ */
 
 window.PAQUETES = [
+  /* ---------- CARNAVALES 2027 ---------- */
+  {
+    "pais": "Argentina",
+    "moneda": "ARS",
+    "reserva": 0,
+    "gastosAdministrativos": null,
+    "pagoConsulta": "Consultá formas de pago según la propuesta",
+    "destacado": "Carnavales 2027",
+    "id": "carnaval-gualeguaychu-guaychu",
+    "nombre": "Carnaval de Gualeguaychú + Termas del Guaychú",
+    "provincia": "Entre Ríos",
+    "region": "Litoral",
+    "puerta": "full-day",
+    "tags": [
+      "carnavales",
+      "full-day",
+      "termas"
+    ],
+    "foto": "../foto-carnavales-gualeguaychu.jpg",
+    "fotoAlt": "Comparsa desfilando en el Carnaval de Gualeguaychú",
+    "fotoCredito": "Kevin Jones · CC BY 2.0",
+    "transporte": "Bus ida y vuelta",
+    "fechas": "16, 23 y 30 ene · 13, 20 y 27 feb de 2027",
+    "duracion": "Full day · sin alojamiento",
+    "precio": 159999,
+    "aclaracionPrecio": "Elegí la propuesta: las fechas, el tipo de entrada y los gastos se detallan en cada opción.",
+    "incluye": [
+      "Bus ida y vuelta",
+      "Coordinación durante el viaje",
+      "Entrada a las Termas del Guaychú",
+      "Entrada al carnaval según propuesta"
+    ],
+    "salidas": [
+      {
+        "fechas": "23 y 30 ene · 13, 20 y 27 feb de 2027 · Con tribuna",
+        "precio": 159999,
+        "transporte": "Transporte ida y vuelta",
+        "gastosAdministrativos": 15000,
+        "aclaracionPrecio": "Consultá planes en 1, 3 o 6 cuotas.",
+        "incluye": [
+          "Entrada a las Termas del Guaychú",
+          "Entrada al corsódromo con tribuna",
+          "Transporte ida y vuelta",
+          "Coordinador"
+        ]
+      },
+      {
+        "fechas": "16 y 30 ene de 2027 · Entrada general",
+        "precio": 169000,
+        "transporte": "Bus ida y vuelta",
+        "gastosAdministrativos": null,
+        "aclaracionPrecio": "Gastos adicionales y formas de pago a consultar.",
+        "incluye": [
+          "Bus ida y vuelta",
+          "Coordinación durante el viaje",
+          "Entrada al Complejo Termal Guaychú",
+          "Entrada general al Carnaval de Gualeguaychú",
+          "Sorteo entre los pasajeros",
+          "Salidas desde CABA y provincia de Buenos Aires"
+        ]
+      }
+    ],
+    "nota": "Dos propuestas distintas: revisar el tipo de entrada y los gastos de cada opción. Sin alojamiento."
+  },
+  {
+    "pais": "Argentina",
+    "moneda": "ARS",
+    "reserva": 0,
+    "gastosAdministrativos": 15000,
+    "pagoConsulta": "Consultá los planes en 1, 3 o 6 cuotas",
+    "destacado": "Carnavales 2027",
+    "id": "carnaval-salta-norteno",
+    "nombre": "Salta · Carnavales norteños",
+    "provincia": "Salta",
+    "region": "Norte",
+    "puerta": "escapadas",
+    "tags": [
+      "carnavales",
+      "escapadas"
+    ],
+    "foto": "../foto-carnavales-salta.jpg",
+    "fotoAlt": "Catedral de Salta iluminada de noche",
+    "transporte": "Bus semicama",
+    "fechas": "5 feb de 2027",
+    "duracion": "6 días / 3 noches",
+    "hotel": "Hotel Buenos Aires",
+    "precio": 469999,
+    "aclaracionPrecio": "Coche cama opcional: adicional $20.000 por persona. Consultá base de habitación y disponibilidad.",
+    "incluye": [
+      "3 noches de alojamiento en Hotel Buenos Aires",
+      "Media pensión",
+      "Bus semicama",
+      "City tour por Salta",
+      "Excursiones a Purmamarca, Tilcara y Humahuaca"
+    ],
+    "nota": "Coche cama opcional: adicional $20.000. Gastos administrativos, de reserva y bancarios: $15.000 por persona."
+  },
+  {
+    "pais": "Argentina",
+    "moneda": "ARS",
+    "reserva": 0,
+    "gastosAdministrativos": 15000,
+    "pagoConsulta": "Consultá los planes en 1, 3 o 6 cuotas",
+    "destacado": "Carnavales 2027",
+    "id": "carnaval-chajari-termas",
+    "nombre": "Chajarí · Carnavales y termas",
+    "provincia": "Entre Ríos",
+    "region": "Litoral",
+    "puerta": "escapadas",
+    "tags": [
+      "carnavales",
+      "escapadas",
+      "termas"
+    ],
+    "foto": "../foto-carnavales-chajari.jpg",
+    "fotoAlt": "Parque termal de Chajarí, Entre Ríos",
+    "fotoCredito": "Consejo General de Educación de Entre Ríos · CC BY-SA 4.0",
+    "transporte": "Bus semicama",
+    "fechas": "30 ene · 6 feb de 2027",
+    "duracion": "3 días / 2 noches o 4 días / 3 noches",
+    "hotel": "Hotel Mainumby Chajarí",
+    "precio": 229999,
+    "aclaracionPrecio": "La duración y la tarifa dependen de la fecha elegida. Consultá base de habitación.",
+    "incluye": [
+      "Alojamiento en Hotel Mainumby Chajarí",
+      "Desayuno",
+      "Una entrada y traslado a termas en el regreso",
+      "Una entrada al corsódromo con tribuna",
+      "Bus semicama"
+    ],
+    "salidas": [
+      {
+        "fechas": "30 ene de 2027",
+        "precio": 229999,
+        "duracion": "3 días / 2 noches",
+        "hotel": "Hotel Mainumby Chajarí",
+        "transporte": "Bus semicama",
+        "gastosAdministrativos": 15000,
+        "incluye": [
+          "2 noches de alojamiento en Hotel Mainumby Chajarí",
+          "Desayuno",
+          "Una entrada y traslado a termas en el regreso",
+          "Una entrada al corsódromo con tribuna",
+          "Bus semicama"
+        ]
+      },
+      {
+        "fechas": "6 feb de 2027",
+        "precio": 270999,
+        "duracion": "4 días / 3 noches",
+        "hotel": "Hotel Mainumby Chajarí",
+        "transporte": "Bus semicama",
+        "gastosAdministrativos": 15000,
+        "incluye": [
+          "3 noches de alojamiento en Hotel Mainumby Chajarí",
+          "Desayuno",
+          "Una entrada y traslado a termas en el regreso",
+          "Una entrada al corsódromo con tribuna",
+          "Bus semicama"
+        ]
+      }
+    ],
+    "nota": "Gastos administrativos, de reserva y bancarios: $15.000 por persona. Consultar planes en 1, 3 o 6 cuotas."
+  },
+  {
+    "pais": "Argentina",
+    "moneda": "ARS",
+    "reserva": 0,
+    "gastosAdministrativos": 15000,
+    "pagoConsulta": "Consultá los planes en 1, 3 o 6 cuotas",
+    "destacado": "Carnavales 2027",
+    "id": "carnaval-bariloche",
+    "nombre": "Bariloche · Carnavales",
+    "provincia": "Río Negro",
+    "region": "Patagonia",
+    "puerta": "escapadas",
+    "tags": [
+      "carnavales",
+      "escapadas"
+    ],
+    "foto": "../foto-carnavales-bariloche.jpg",
+    "fotoAlt": "Vista aérea de Bariloche, su catedral y la costa del lago Nahuel Huapi",
+    "fotoCredito": "Gajes del Youtuber · CC BY 3.0",
+    "transporte": "Bus semicama",
+    "fechas": "5 feb de 2027",
+    "duracion": "6 días / 3 noches",
+    "hotel": "Hotel Internacional o similar",
+    "precio": 589999,
+    "aclaracionPrecio": "Coche cama opcional: adicional $20.000 por persona. Consultá base de habitación y disponibilidad.",
+    "incluye": [
+      "3 noches en Hotel Internacional o similar",
+      "Media pensión",
+      "Bus semicama",
+      "Visita a la fábrica de chocolates"
+    ],
+    "nota": "Coche cama opcional: adicional $20.000. Gastos administrativos, de reserva y bancarios: $15.000 por persona."
+  },
+  {
+    "pais": "Argentina",
+    "moneda": "ARS",
+    "reserva": 0,
+    "gastosAdministrativos": 15000,
+    "pagoConsulta": "Consultá los planes en 1, 3 o 6 cuotas",
+    "destacado": "Carnavales 2027",
+    "id": "carnaval-huerta-grande",
+    "nombre": "Huerta Grande · Carnavales",
+    "provincia": "Córdoba",
+    "region": "Centro",
+    "puerta": "escapadas",
+    "tags": [
+      "carnavales",
+      "escapadas"
+    ],
+    "foto": "../foto-carnavales-huerta-grande.jpg",
+    "fotoAlt": "Estación de Huerta Grande, en el valle de Punilla, Córdoba",
+    "fotoCredito": "galio · CC BY-SA 2.0",
+    "transporte": "Bus semicama",
+    "fechas": "5 feb de 2027",
+    "duracion": "5 días / 3 noches",
+    "hotel": "Hotel 11 de Junio",
+    "precio": 385999,
+    "aclaracionPrecio": "Consultá base de habitación y disponibilidad.",
+    "incluye": [
+      "3 noches de alojamiento en Hotel 11 de Junio",
+      "Media pensión",
+      "Bus semicama"
+    ],
+    "nota": "Gastos administrativos, de reserva y bancarios: $15.000 por persona."
+  },
+  {
+    "pais": "Argentina",
+    "moneda": "ARS",
+    "reserva": 0,
+    "gastosAdministrativos": 15000,
+    "pagoConsulta": "Consultá los planes en 1, 3 o 6 cuotas",
+    "destacado": "Carnavales 2027",
+    "id": "carnaval-puerto-madryn",
+    "nombre": "Puerto Madryn · Playa Unión y Las Grutas",
+    "provincia": "Chubut",
+    "region": "Patagonia",
+    "puerta": "escapadas",
+    "tags": [
+      "carnavales",
+      "escapadas"
+    ],
+    "foto": "../foto-carnavales-puerto-madryn.jpg",
+    "fotoAlt": "Vista de la ciudad y la costa de Puerto Madryn",
+    "fotoCredito": "Banfield · CC BY-SA 2.5 AR",
+    "transporte": "Bus semicama",
+    "fechas": "5 feb de 2027",
+    "duracion": "6 días / 3 noches",
+    "hotel": "Hotel Petit / Marina o similar",
+    "precio": 489999,
+    "aclaracionPrecio": "Coche cama opcional: adicional $20.000 por persona. Consultá base de habitación y disponibilidad.",
+    "incluye": [
+      "3 noches en Hotel Petit / Marina o similar",
+      "Media pensión",
+      "Bus semicama",
+      "Excursión a Playa Unión",
+      "Visita a Las Grutas"
+    ],
+    "nota": "Coche cama opcional: adicional $20.000. Gastos administrativos, de reserva y bancarios: $15.000 por persona."
+  },
+  {
+    "pais": "Argentina",
+    "moneda": "ARS",
+    "reserva": 0,
+    "gastosAdministrativos": 15000,
+    "pagoConsulta": "Consultá los planes en 1, 3 o 6 cuotas",
+    "destacado": "Carnavales 2027",
+    "id": "carnaval-san-rafael",
+    "nombre": "San Rafael · Carnavales",
+    "provincia": "Mendoza",
+    "region": "Cuyo",
+    "puerta": "escapadas",
+    "tags": [
+      "carnavales",
+      "escapadas"
+    ],
+    "foto": "../foto-carnavales-san-rafael.jpg",
+    "fotoAlt": "Paisaje del Cañón del Atuel en San Rafael, Mendoza",
+    "fotoCredito": "Pablo D. Flores · CC BY-SA 2.5",
+    "transporte": "Bus semicama",
+    "fechas": "5 feb de 2027",
+    "duracion": "5 días / 3 noches",
+    "hotel": "Hotel Intis",
+    "precio": 385999,
+    "aclaracionPrecio": "Coche cama opcional: adicional $20.000 por persona. Consultá base de habitación y disponibilidad.",
+    "incluye": [
+      "3 noches de alojamiento en Hotel Intis",
+      "Media pensión",
+      "Bus semicama"
+    ],
+    "nota": "Coche cama opcional: adicional $20.000. Gastos administrativos, de reserva y bancarios: $15.000 por persona."
+  },
+
   {
     id: "v27-mar-del-plata-le-mirage",
     nombre: "Mar del Plata · Hotel Le Mirage",

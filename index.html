@@ -1207,7 +1207,7 @@
       box-shadow: 0 16px 36px rgba(53,25,71,.2);
     }
     [data-cyber-acceso][hidden] { display: none; }
-    [data-fiestas-acceso][hidden] { display: none; }
+    [data-fiestas-acceso][hidden], [data-carnavales-acceso][hidden] { display: none; }
     .header-cuotas--fiestas{background:#17473f;color:#ffe6a7;border-color:#e5c27b}
     .header-cuotas--solos{background:#123447;color:#fff;border-color:#08989b}
     .solos-destacado{display:flex;align-items:center;flex-wrap:wrap;gap:24px;margin-bottom:36px;padding:20px;border-radius:var(--radius);background:linear-gradient(115deg,#123447,#077b7e);color:#fff;text-decoration:none;box-shadow:var(--shadow)}
@@ -4178,6 +4178,7 @@
       <div class="container barra-avisos-inner">
         <a class="header-cuotas header-cuotas--cyber" href="cyber/" data-cyber-acceso hidden>⚡ Cyber · Ver promociones</a>
         <a class="header-cuotas header-cuotas--fiestas" href="fiestas/" data-fiestas-acceso hidden>🎄 Navidad y fin de año</a>
+        <a class="header-cuotas header-cuotas--solos" href="carnavales/" data-carnavales-acceso hidden>Carnavales 2027</a>
         <a class="header-cuotas header-cuotas--solos" href="solos-y-solas/" data-solos-acceso hidden>Solos y Solas · Viaje grupal</a>
         <!-- data-hasta: cuando la fecha pasa, el chip se esconde solo y la
              barra deja de mandar a una landing vencida. Para apuntar al
@@ -4260,6 +4261,10 @@
           <img src="foto-mardel-le-mirage-costa-noche.jpeg" alt="La costa de Mar del Plata iluminada al anochecer" width="993" height="889" loading="lazy">
           <span class="solos-destacado-texto"><small>Especial verano 2027 · Enero y febrero</small><strong>¡Tu verano en Mar del Plata!</strong><span>Hotel Le Mirage · 3 noches · Media pensión</span><br><span>Coche cama total / cama suite y traslados al hotel</span><br><b id="mardel-precio"></b><br><span id="mardel-gastos"></span></span>
           <span class="solos-destacado-cta">Ver fechas y paquete</span>
+        </a>
+        <a class="solos-destacado" href="carnavales/" data-carnavales-acceso hidden>
+          <span class="solos-destacado-texto"><small>Escapadas especiales · Carnavales 2027</small><strong>¡Carnaval también se disfruta viajando!</strong><span>Elegí tu destino y conocé las fechas, los hoteles y qué incluye cada propuesta.</span></span>
+          <span class="solos-destacado-cta">Ver salidas de Carnaval</span>
         </a>
         <a class="solos-destacado" href="solos-y-solas/" data-solos-acceso hidden>
           <img src="foto-sierra-sol-pileta-exterior.png" alt="Pileta del Hotel Sierra Sol en Villa Carlos Paz" width="1092" height="824" loading="lazy">
@@ -4660,6 +4665,8 @@
     (function () {
       const ofertas = (window.PAQUETES || []).filter(p => p.cyberActiva);
       const fiestas = (window.PAQUETES || []).some(p => p.tags.includes('fiestas'));
+      const carnavales = (window.PAQUETES || []).some(p => p.tags.includes('carnavales'));
+      document.querySelectorAll('[data-carnavales-acceso]').forEach(el => { el.hidden = !carnavales; });
       const solos = (window.PAQUETES || []).filter(p => p.tags.includes('solos-y-solas'));
       const mardel = (window.PAQUETES || []).find(p => p.id === 'v27-mar-del-plata-le-mirage');
       document.querySelectorAll('[data-mardel-acceso]').forEach(el => { el.hidden = !mardel; });
