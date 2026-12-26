@@ -10,7 +10,7 @@
    - `tags`    → colecciones transversales (ej: termas), NO duplican el dato.
    - `reserva` → gastos de reserva por pasajero, ya calculados en la
                  moneda del paquete. Los full day no tienen.
-   - Solo se publican salidas de septiembre 2026 en adelante.
+   - Solo se publican salidas futuras. Revisar también las fechas de cada variante.
    - Las salidas marcadas "Completo" por el operador no se cargan.
    ============================================================ */
 
@@ -494,30 +494,15 @@ window.PAQUETES = [
   /* ---------- NAVIDAD Y FIN DE AÑO 2026 ---------- */
   {
     "id": "fiestas-merlo",
-    "nombre": "Merlo · Navidad y fin de año",
+    "nombre": "Merlo · Fin de año",
     "provincia": "San Luis",
     "region": "Sierras",
     "foto": "../foto-merlo-mirador.jpg",
     "fotoCredito": "Mariano Melgar · CC BY-SA 3.0",
-    "fechas": "22 y 29 dic",
+    "fechas": "29 dic",
     "duracion": "6 días / 4 noches",
     "hotel": "Clima 3",
     "salidas": [
-      {
-        "fechas": "22 dic · Navidad",
-        "precio": 339640,
-        "hotel": "Clima 3",
-        "duracion": "6 días / 4 noches",
-        "transporte": "Bus semicama",
-        "incluye": [
-          "Traslado en bus semicama",
-          "Alojamiento",
-          "Desayuno"
-        ],
-        "opcionales": [
-          "Media pensión (incluye cena del 24/12)"
-        ]
-      },
       {
         "fechas": "29 dic · Fin de año",
         "precio": 357280,
@@ -541,7 +526,7 @@ window.PAQUETES = [
       "fiestas"
     ],
     "transporte": "Bus semicama",
-    "precio": 339640,
+    "precio": 357280,
     "moneda": "ARS",
     "reserva": 15000,
     "fotoAlt": "Paisaje de Merlo",
@@ -555,30 +540,15 @@ window.PAQUETES = [
   },
   {
     "id": "fiestas-carlos-paz",
-    "nombre": "Villa Carlos Paz · Navidad y fin de año",
+    "nombre": "Villa Carlos Paz · Fin de año",
     "provincia": "Córdoba",
     "region": "Sierras",
     "foto": "../landing-carlos-paz.jpg",
     "fotoCredito": "Ezarate · CC BY-SA",
-    "fechas": "22 y 29 dic",
+    "fechas": "29 dic",
     "duracion": "6 días / 4 noches",
-    "hotel": "El Mirador / Turín, según opción",
+    "hotel": "Turín / El Mirador",
     "salidas": [
-      {
-        "fechas": "22 dic · Navidad",
-        "precio": 357680,
-        "hotel": "El Mirador",
-        "duracion": "6 días / 4 noches",
-        "transporte": "Bus semicama",
-        "incluye": [
-          "Traslado en bus semicama",
-          "Alojamiento",
-          "Desayuno"
-        ],
-        "opcionales": [
-          "Media pensión (incluye cena del 24/12)"
-        ]
-      },
       {
         "fechas": "29 dic · Fin de año",
         "precio": 328240,
@@ -998,98 +968,6 @@ window.PAQUETES = [
   /* ---------- NOVIEMBRE Y DICIEMBRE 2026 — Full day ---------- */
 
 
-  {
-    "id": "fd-tigre-noche",
-    "nombre": "Tigre de noche · gastronomía, show y baile",
-    "pais": "Argentina",
-    "region": "Provincia de Buenos Aires",
-    "puerta": "full-day",
-    "tags": [
-      "full-day"
-    ],
-    "transporte": "Lancha · encuentro en Tigre",
-    "fechas": "11 dic",
-    "duracion": "Salida nocturna",
-    "precio": 109900,
-    "moneda": "ARS",
-    "reserva": 0,
-    "gastosAdministrativos": null,
-    "foto": "../foto-tigre-nocturna-portada.png",
-    "fotoAlt": "Museo de Arte Tigre iluminado de noche junto al río",
-    "incluye": [
-      "Punto de encuentro: Estación Fluvial de Tigre",
-      "Paseo en lancha de aproximadamente 1 hora y 15 minutos",
-      "Traslado al Club Velero",
-      "Cena",
-      "Show y baile"
-    ],
-    "provincia": "Buenos Aires",
-    "subtitulo": "Encuentro en la Estación Fluvial de Tigre"
-  },
-  {
-    "id": "fd-estancia-herradura",
-    "nombre": "Estancia La Herradura",
-    "pais": "Argentina",
-    "region": "Provincia de Buenos Aires",
-    "puerta": "full-day",
-    "tags": [
-      "full-day"
-    ],
-    "transporte": "Bus Mix",
-    "fechas": "19 dic",
-    "duracion": "1 día",
-    "precio": 109990,
-    "moneda": "ARS",
-    "reserva": 0,
-    "gastosAdministrativos": null,
-    "foto": "../collage-herradura-caballos.png",
-    "fotoAlt": "La Herradura: caballos, gastronomía, juegos y espacios de la estancia",
-    "incluye": [
-      "Traslado ida y vuelta en el día en Bus Mix",
-      "Desayuno con infusión y galletas de campo, manteca y dulce",
-      "Almuerzo con empanada, parrilla, ensalada y postre; gaseosas libres durante el almuerzo",
-      "Merienda: mate cocido con pastelitos",
-      "Show musical y baile",
-      "Paseos a caballo"
-    ],
-    "condicionPago": "Efectivo o transferencia",
-    "cuotas": {
-      "cantidad": 6,
-      "valor": 25664
-    }
-  },
-  {
-    "id": "fd-granja-milagros",
-    "nombre": "Despedida de año en Granja Milagros",
-    "pais": "Argentina",
-    "region": "Provincia de Buenos Aires",
-    "puerta": "full-day",
-    "tags": [
-      "full-day"
-    ],
-    "transporte": "Bus Mix",
-    "fechas": "12 dic",
-    "duracion": "1 día",
-    "precio": 99990,
-    "moneda": "ARS",
-    "reserva": 0,
-    "gastosAdministrativos": null,
-    "foto": "../foto-granja-milagros-sin-textos.png",
-    "fotoAlt": "Encuentro al aire libre en el parque de Granja Milagros",
-    "incluye": [
-      "Traslado ida y vuelta en el día en Bus Mix",
-      "Desayuno: infusión y 3 porciones dulces",
-      "Almuerzo: tapeo de escabeches, cazuela caliente, empanada, parrilla, ensaladas y postre",
-      "Bebida libre durante el almuerzo: gaseosa, vino tinto y blanco, soda",
-      "Merienda: infusión, pastelito y torta frita",
-      "Show en vivo con transformista, artista invitado y folklore"
-    ],
-    "condicionPago": "Efectivo o transferencia",
-    "cuotas": {
-      "cantidad": 6,
-      "valor": 23331
-    }
-  },
   /* ---------- BRASIL — Cyber hasta el 11 de noviembre de 2026 ---------- */
   {
     "id": "cyber-brasil-porto-galinhas",
@@ -2193,154 +2071,6 @@ window.PAQUETES = [
       "Coordinador permanente"
     ]
   },
-  {
-    "id": "fd-villa-elisa",
-    "foto": "../foto-termas-villa-elisa.jpg",
-    "fotoAlt": "Piletas del complejo termal de Villa Elisa",
-    "nombre": "Termas de Villa Elisa",
-    "provincia": "Entre Ríos",
-    "pais": "Argentina",
-    "region": "Litoral",
-    "puerta": "full-day",
-    "tags": [
-      "full-day",
-      "termas"
-    ],
-    "transporte": "Bus Mix",
-    "fechas": "20 dic",
-    "duracion": "1 día",
-    "precio": 114990,
-    "moneda": "ARS",
-    "reserva": 0,
-    "incluye": [
-      "Traslado ida y vuelta en el día",
-      "Entrada al complejo termal",
-      "Visita a regionales",
-      "Coordinador permanente"
-    ],
-    "salidas": [
-      {
-        "fechas": "20 dic",
-        "precio": 114990,
-        "condicionPago": "Efectivo o transferencia",
-        "cuotas": {
-          "cantidad": 6,
-          "valor": 26834
-        },
-        "transporte": "Bus Mix",
-        "incluye": [
-          "Traslado ida y vuelta en el día",
-          "Entrada al complejo termal",
-          "Visita a regionales",
-          "Coordinador permanente"
-        ]
-      }
-    ],
-    "cuotas": {
-      "cantidad": 6,
-      "valor": 26834
-    },
-    "condicionPago": "Efectivo o transferencia"
-  },
-  {
-    "id": "fd-san-pedro",
-    "foto": "../landing-san-pedro.jpg",
-    "fotoAlt": "La Campiña de San Pedro sobre el río",
-    "nombre": "San Pedro y La Campiña",
-    "provincia": "Buenos Aires",
-    "pais": "Argentina",
-    "region": "Provincia de Buenos Aires",
-    "puerta": "full-day",
-    "tags": [
-      "full-day"
-    ],
-    "transporte": "Bus Mix",
-    "fechas": "19 dic",
-    "duracion": "1 día",
-    "precio": 109990,
-    "moneda": "ARS",
-    "reserva": 0,
-    "incluye": [
-      "Traslado ida y vuelta en el día",
-      "Visita guiada a La Campiña",
-      "Almuerzo con parrilla libre, guarnición, postre y bebida sin alcohol",
-      "Tiempo libre en Vuelta de Obligado",
-      "Coordinador permanente"
-    ],
-    "salidas": [
-      {
-        "fechas": "19 dic",
-        "precio": 109990,
-        "condicionPago": "Efectivo o transferencia",
-        "cuotas": {
-          "cantidad": 6,
-          "valor": 25664
-        },
-        "transporte": "Bus Mix",
-        "incluye": [
-          "Traslado ida y vuelta en el día",
-          "Visita guiada a La Campiña",
-          "Almuerzo con parrilla libre, guarnición, postre y bebida sin alcohol",
-          "Tiempo libre en Vuelta de Obligado",
-          "Coordinador permanente"
-        ]
-      }
-    ],
-    "cuotas": {
-      "cantidad": 6,
-      "valor": 25664
-    },
-    "condicionPago": "Efectivo o transferencia"
-  },
-  {
-    "id": "fd-colon",
-    "foto": "../foto-colon.jpg",
-    "fotoAlt": "Costanera de Colón al atardecer",
-    "nombre": "Termas de Colón",
-    "provincia": "Entre Ríos",
-    "pais": "Argentina",
-    "region": "Litoral",
-    "puerta": "full-day",
-    "tags": [
-      "full-day",
-      "termas"
-    ],
-    "transporte": "Bus Mix",
-    "fechas": "19 dic",
-    "duracion": "1 día",
-    "precio": 104990,
-    "moneda": "ARS",
-    "reserva": 0,
-    "incluye": [
-      "Traslado ida y vuelta en el día",
-      "Entrada al complejo termal",
-      "Visita a regionales",
-      "Coordinador permanente"
-    ],
-    "salidas": [
-      {
-        "fechas": "19 dic",
-        "precio": 104990,
-        "condicionPago": "Efectivo o transferencia",
-        "cuotas": {
-          "cantidad": 6,
-          "valor": 24500
-        },
-        "transporte": "Bus Mix",
-        "incluye": [
-          "Traslado ida y vuelta en el día",
-          "Entrada al complejo termal",
-          "Visita a regionales",
-          "Coordinador permanente"
-        ]
-      }
-    ],
-    "cuotas": {
-      "cantidad": 6,
-      "valor": 24500
-    },
-    "condicionPago": "Efectivo o transferencia"
-  },
 
   /* ---------- FULL DAY (collage vertical) ----------
      Los dos usan el collage del operador entero, sin recortar: son
@@ -2392,7 +2122,7 @@ window.PAQUETES = [
     puerta: "escapadas",
     tags: ["escapadas"],
     transporte: "Bus semicama",
-    fechas: "Consultar fecha · diciembre",
+    fechas: "Consultá próximas salidas",
     duracion: "6 días / 4 noches",
     hotel: "Clima 3 / Gran Parque",
     precio: 333940,
@@ -2422,7 +2152,7 @@ window.PAQUETES = [
     puerta: "escapadas",
     tags: ["escapadas"],
     transporte: "Bus semicama",
-    fechas: "Consultar fecha · diciembre",
+    fechas: "Consultá próximas salidas",
     duracion: "6 días / 4 noches",
     hotel: "Luz y Fuerza — habitación standard",
     precio: 436940,
@@ -2452,7 +2182,7 @@ window.PAQUETES = [
     puerta: "escapadas",
     tags: ["escapadas"],
     transporte: "Bus semicama",
-    fechas: "Consultar fecha · diciembre",
+    fechas: "Consultá próximas salidas",
     duracion: "5 días / 4 noches",
     hotel: "The New Place — piscina y comedor",
     precio: 292180,
@@ -2481,7 +2211,7 @@ window.PAQUETES = [
     puerta: "escapadas",
     tags: ["escapadas", "termas"],
     transporte: "Bus cama",
-    fechas: "Consultar fecha · diciembre",
+    fechas: "Consultá próximas salidas",
     duracion: "7 días / 4 noches",
     hotel: "Termas de Copahue",
     precio: 940180,
@@ -2514,7 +2244,7 @@ window.PAQUETES = [
     puerta: "escapadas",
     tags: ["escapadas", "termas"],
     transporte: "Bus semicama",
-    fechas: "diciembre",
+    fechas: "Consultá próximas salidas",
     duracion: "5 días / 4 noches",
     hotel: "Clima Termal Suite / Ex Apart La Fuente",
     precio: 268340,
@@ -2539,7 +2269,7 @@ window.PAQUETES = [
     puerta: "escapadas",
     tags: ["escapadas", "termas"],
     transporte: "Bus semicama",
-    fechas: "diciembre",
+    fechas: "Consultá próximas salidas",
     duracion: "5 días / 4 noches",
     hotel: "Paraíso Termal / Guarumba",
     precio: 327180,
@@ -2562,7 +2292,7 @@ window.PAQUETES = [
     puerta: "escapadas",
     tags: ["escapadas", "playa"],
     transporte: "Bus semicama",
-    fechas: "Diciembre",
+    fechas: "Consultá próximas salidas",
     duracion: "5 días / 4 noches",
     hotel: "The New Place — piscina y comedor",
     precio: 292180,
@@ -2590,7 +2320,7 @@ window.PAQUETES = [
     puerta: "escapadas",
     tags: ["escapadas", "termas"],
     transporte: "Bus cama",
-    fechas: "Diciembre",
+    fechas: "Consultá próximas salidas",
     duracion: "7 días / 4 noches",
     hotel: "Termas de Copahue",
     precio: 940180,
@@ -2613,7 +2343,7 @@ window.PAQUETES = [
     puerta: "escapadas",
     tags: ["escapadas", "sierras"],
     transporte: "Bus semicama",
-    fechas: "diciembre",
+    fechas: "Consultá próximas salidas",
     duracion: "6 días / 4 noches",
     hotel: "San Jorge — habitación standard",
     precio: 348640,
@@ -2639,7 +2369,7 @@ window.PAQUETES = [
     puerta: "escapadas",
     tags: ["escapadas", "sierras"],
     transporte: "Bus semicama",
-    fechas: "diciembre",
+    fechas: "Consultá próximas salidas",
     duracion: "6 días / 4 noches",
     hotel: "El Mirador",
     precio: 314740,
@@ -2732,7 +2462,7 @@ window.PAQUETES = [
     puerta: "aereos",
     tags: ["aereos", "patagonia"],
     transporte: "Aéreo Aerolíneas Argentinas",
-    fechas: "diciembre",
+    fechas: "Consultá próximas salidas",
     duracion: "7 días / 6 noches",
     hotel: "Ushuaia (Ushuaia) + Tehuel (El Calafate)",
     precio: 1543840,
@@ -2875,7 +2605,7 @@ window.PAQUETES = [
     precio: 1599,
     moneda: "USD",
     reserva: 50,
-    destacado: "Seña USD 250 + 7 cuotas de USD 200",
+    destacado: "Consultá las formas de pago vigentes",
     incluye: ["Aéreo ida y vuelta con equipaje 20 kg", "Transfer in/out", "7 noches con desayuno", "Coordinador permanente"]
   },
 
@@ -3246,7 +2976,7 @@ window.PUERTAS = [
     fotoAlt: "Valle y sierras en La Falda",
     eyebrow: "De 4 a 6 noches",
     titulo: "Escapadas en bus",
-    bajada: "Salidas grupales con coordinador, en diciembre.",
+    bajada: "Salidas grupales con coordinador. Consultá las fechas de cada propuesta.",
     tag: "escapadas"
   },
   {
