@@ -2043,6 +2043,100 @@ window.PAQUETES = [
 
 
   /* ---------- FULL DAY ---------- */
+  {
+    "provincia": "Buenos Aires",
+    "pais": "Argentina",
+    "region": "Buenos Aires",
+    "puerta": "full-day",
+    "transporte": "Bus semicama",
+    "duracion": "Full day · sin alojamiento",
+    "moneda": "ARS",
+    "reserva": 0,
+    "gastosAdministrativos": 10000,
+    "destacado": "Verano 2027 · Incluye pileta",
+    "id": "fd-abbott-verano-2027",
+    "nombre": "Abbott",
+    "foto": "../foto-full-day-abbott-verano-2027.png",
+    "fotoAlt": "Cartel de Abbott y vías junto a la estación ferroviaria",
+    "tags": [
+      "full-day",
+      "verano-2027"
+    ],
+    "subtitulo": "Restó Fuegos de Abbott · Con pileta",
+    "fechas": "21 feb de 2027",
+    "precio": 119000,
+    "incluye": [
+      "Bus semicama",
+      "Salida de día completo",
+      "Restó Fuegos de Abbott",
+      "Coordinador",
+      "Acceso a pileta"
+    ],
+    "aclaracionPrecio": "Consultá el menú y los puntos de ascenso."
+  },
+  {
+    "provincia": "Buenos Aires",
+    "pais": "Argentina",
+    "region": "Buenos Aires",
+    "puerta": "full-day",
+    "transporte": "Bus semicama",
+    "duracion": "Full day · sin alojamiento",
+    "moneda": "ARS",
+    "reserva": 0,
+    "gastosAdministrativos": 10000,
+    "destacado": "Verano 2027 · Incluye pileta",
+    "id": "fd-termas-dolores-verano-2027",
+    "nombre": "Termas de Dolores",
+    "foto": "../foto-full-day-dolores-verano-2027.png",
+    "fotoAlt": "Vista de las piletas y espacios verdes del complejo Termas de Dolores",
+    "tags": [
+      "full-day",
+      "termas",
+      "verano-2027"
+    ],
+    "subtitulo": "Día de termas · Incluye pileta",
+    "fechas": "24 ene · 27 feb de 2027",
+    "precio": 69000,
+    "incluye": [
+      "Bus semicama",
+      "Salida de día completo",
+      "Coordinador",
+      "Acceso a pileta"
+    ],
+    "aclaracionPrecio": "Consultá los puntos de ascenso."
+  },
+  {
+    "provincia": "Buenos Aires",
+    "pais": "Argentina",
+    "region": "Buenos Aires",
+    "puerta": "full-day",
+    "transporte": "Bus semicama",
+    "duracion": "Full day · sin alojamiento",
+    "moneda": "ARS",
+    "reserva": 0,
+    "gastosAdministrativos": 10000,
+    "destacado": "Verano 2027 · Incluye pileta",
+    "id": "fd-carlos-keen-verano-2027",
+    "nombre": "Carlos Keen",
+    "foto": "../foto-full-day-carlos-keen-verano-2027.png",
+    "fotoAlt": "Edificio histórico de ladrillos de la estación Carlos Keen",
+    "tags": [
+      "full-day",
+      "verano-2027"
+    ],
+    "subtitulo": "Restó La Caballeriza de Keen · Con pileta",
+    "fechas": "30 ene de 2027",
+    "precio": 99000,
+    "incluye": [
+      "Bus semicama",
+      "Salida de día completo",
+      "Restó La Caballeriza de Keen",
+      "Coordinador",
+      "Acceso a pileta"
+    ],
+    "aclaracionPrecio": "Consultá el menú y los puntos de ascenso."
+  },
+
 
 
   {
